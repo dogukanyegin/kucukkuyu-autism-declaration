@@ -1,0 +1,1 @@
+# kucukkuyu-autism-declaration
