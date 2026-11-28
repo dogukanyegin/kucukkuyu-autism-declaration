@@ -1,0 +1,19 @@
+Create a Tally form titled “The Küçükkuyu Autism Declaration — Signatory Application / İmza Başvurusu”. Do not publish it until the organiser confirms the privacy notice, cross-border transfer arrangements, final declaration URL and contact address. English and Turkish labels together; accessible simple layout, no mandatory free-text explanations, no file upload, no health/diagnosis information, no identity documents. This is an endorsement application, not an automatically published signature.
+
+Intro: Read the full seventeen articles, version 1.1, at [verified declaration URL]. Individuals may apply in their own name; organisational representation requires explicit authority. Applicants must be at least 18. Please do not submit medical or other sensitive personal information. Review the privacy notice at [verified notice URL] before submitting.
+
+Fields:
+1. Full name / Ad soyad (required, short text)
+2. Email address / E-posta (required, email; private verification only)
+3. Country / Ülke (required, short text)
+4. Professional affiliation / Mesleki kurum (optional, short text; no implied institutional endorsement)
+5. Type of endorsement / Destek türü (required single choice: Individual / Bireysel; Authorised organisation representative / Yetkili kurum temsilcisi)
+6. If organisation representative: organisation name and confirmation of authority (required conditionally; manually confirm authority by official channel)
+7. Required acknowledgement: I am at least 18 and I have read and endorse the seventeen articles of version 1.1. / 18 yaşını doldurdum ve 1.1 sürümünün 17 maddesini okuyup benimsiyorum.
+8. Required acknowledgement of reading the completed privacy notice (not blanket data processing consent).
+9. Optional separate public listing permission, unchecked by default: I authorise publication of my name and country, and my affiliation if supplied for publication, in the public signatory list. I understand that public information can be copied, indexed and retained in repository history or archives. / İmza listesinde adımın, ülkemin ve yayın için verdiğim kurum bilgimin yayımlanmasına izin veriyorum. Bu bilgilerin kopyalanabileceğini, indekslenebileceğini ve arşivlerde veya Git geçmişinde kalabileceğini biliyorum.
+10. Optional separate field for the affiliation to publish (blank means no affiliation published).
+
+Confirmation: Your application has been received. It is not yet verified or publicly listed. The organiser may contact you privately to verify your endorsement. You can request withdrawal via the contact address in the privacy notice.
+
+Enable duplicate/spam protection if available; keep submissions private; no public response link; no external integrations unless explicitly authorised. Never add submitted emails to newsletters automatically. No automatic public register publishing. Do not add sample signatories.

@@ -1,0 +1,13 @@
+AYDINLATMA METNİ / PRIVACY NOTICE — DOLDURULACAK TASLAK
+Veri sorumlusu / Controller: [gerçek kişi veya kuruluş, tam kimlik ve iletişim adresi]
+Contact for rights and withdrawal / Hak ve geri çekme iletişimi: [public email]
+Purpose / Amaç: Bildirge desteğinin kaydı, başvurunun doğrulanması, ayrı yayın izni varsa kamuya açık imzacı listesi.
+Data / Veri: Ad, ülke, e-posta (özel), isteğe bağlı kurum, yetki beyanı, destek ve yayın izni kayıtları. Sağlık verisi talep edilmez.
+Legal basis / Hukuki sebep: [KVKK m.5 ve varsa uygulanabilir GDPR m.6 kapsamındaki her amaç için belirle; yayın izni ayrı; özel nitelikli veri ortaya çıkarsa m.6 ve ilgili GDPR m.9 değerlendirmesi].
+Recipients / Alıcılar: [Tally ve ilgili alt işleyenleri; doğrulama yetkilileri; yalnız izinli alanlar için GitHub Pages ve kamuoyu].
+Cross-border transfer / Yurt dışı aktarım: [KVKK m.9 geçerli aktarım mekanizması ve varsa bildirim, ilgili GDPR yükümlülükleri; Tally DPA ve güncel alt işleyenleri incele].
+Retention / Saklama: [amacına göre gerçek süreler, ör. doğrulanmayan başvurular 90 gün — sadece uygulanabilir ve onaylıysa; kabul edilen destek kayıtları için ayrı süre].
+Rights / Haklar: KVKK m.11 kapsamındaki haklar ve başvuru yöntemi; uygulanıyorsa GDPR erişim, düzeltme, silme, itiraz ve diğer haklar; yayın iznini geri çekme. Kamuya açık kopyalar ve Git geçmişi nedeniyle silme sınırlarını açıkça belirt.
+Collection method / Toplama yöntemi: Tally üzerinden elektronik başvuru; imzacı listesi manuel onayla oluşturulur.
+
+Bu belge tek başına tamamlanmış aydınlatma metni değildir. Köşeli parantezleri doldur, Türkçe ve İngilizce gerçek metni yayımla; uluslararası hedef kitle için erişilebilir çevirilerini hazırla. Formu açmadan önce KVKK ve uygulanabilir diğer veri koruma koşullarını doğrula. Tally’nin GDPR uyumu tek başına Türkiye’den düzenli yurtdışı aktarımını hukuka uygun hale getirmez.
